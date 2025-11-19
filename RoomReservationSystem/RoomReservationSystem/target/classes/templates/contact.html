@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="nav::Layout(~{::section})">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Room Reservation System</title>
+</head>
+
+<body>
+    <section class="contact-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Contact Us</h2>
+                <p class="text-muted">We’d love to hear from you. Get in touch with us!</p>
+            </div>
+
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-md-6 mb-4">
+                    <h4 class="fw-bold mb-3">Our Office</h4>
+                    <p><i class="fas fa-map-marker-alt me-2 text-primary"></i> 123 Hotel Street, City, Country</p>
+                    <p><i class="fas fa-phone me-2 text-primary"></i> +1 234 567 890</p>
+                    <p><i class="fas fa-envelope me-2 text-primary"></i> support@roomreservation.com</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter your email">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary px-4">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

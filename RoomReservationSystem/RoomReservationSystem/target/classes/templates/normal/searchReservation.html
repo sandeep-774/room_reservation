@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="normal/nav :: Layout(~{::section})">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Reservation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <section>
+        <div class="container mt-4">
+            <div class="row">
+
+                <!-- Sidebar -->
+                <div class="col-md-3">
+                    <div class="list-group shadow-sm rounded-3">
+                        <p class="list-group-item text-center fw-bold bg-success text-white rounded-top">
+                            👤 <span th:text="${name}">User</span>
+                        </p>
+                        <a th:href="@{/user/dashboard}" class="list-group-item">Dashboard</a>
+                        <a th:href="@{/user/viewReservations}" class="list-group-item">View Reservations</a>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="col-md-9">
+                    <div class="card shadow-lg border-0 rounded-3">
+                        <div class="card-body">
+                            <h3 class="card-title mb-3">🔍 Search Reservation</h3>
+
+                            <form th:action="@{/user/searchReservation}" method="post">
+                                <div class="mb-3">
+                                    <label class="form-label">Enter Aadhar</label>
+                                    <input type="text" name="aadhar" class="form-control" required>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Enter Contact</label>
+                                    <input type="text" name="contact" class="form-control" required>
+                                </div>
+
+                                <div class="d-flex justify-content-between">
+                                    <a th:href="@{/user/dashboard}" class="btn btn-secondary">Cancel</a>
+                                    <button type="submit" class="btn btn-primary">Search</button>
+                                </div>
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

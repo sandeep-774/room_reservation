@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="nav::Layout(~{::section})">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Room Reservation System</title>
+</head>
+
+<body>
+    <section class="about-section py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">About Us</h2>
+                <p class="text-muted">Learn more about our mission, values, and what we offer.</p>
+            </div>
+
+            <div class="row align-items-center">
+                <!-- Left Content -->
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <h3 class="fw-bold mb-3">Who We Are</h3>
+                    <p>
+                        Welcome to our <strong>Room Reservation System</strong>, your trusted partner in
+                        simplifying hotel bookings and reservations. We are committed to offering
+                        seamless, user-friendly, and secure services that help travelers find their
+                        perfect stay with just a few clicks.
+                    </p>
+                    <!-- <p>
+                        Our mission is to provide the best booking experience for both leisure and
+                        business travelers, ensuring comfort, convenience, and affordability.
+                    </p> -->
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check-circle text-primary me-2"></i> Easy and quick room reservations</li>
+                        <li><i class="fas fa-check-circle text-primary me-2"></i> Manage your bookings anytime</li>
+                        <li><i class="fas fa-check-circle text-primary me-2"></i> Secure and reliable system</li>
+                    </ul>
+                </div>
+
+                <!-- Right Image -->
+                <div class="col-md-6 text-center">
+                    <img th:src="@{/images/aboutimage.jpg}" alt="About Us" class="rounded-circle shadow"
+                        style="width: 300px; height: 300px; object-fit: cover;">
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values Section -->
+    <section class="values-section py-5">
+        <div class="container text-center">
+            <h3 class="fw-bold mb-4">Our Values</h3>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <i class="fas fa-user-shield fa-3x text-primary mb-3"></i>
+                    <h5 class="fw-bold">Trust & Security</h5>
+                    <p>We ensure safe and secure reservations with complete transparency.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="fas fa-bolt fa-3x text-primary mb-3"></i>
+                    <h5 class="fw-bold">Efficiency</h5>
+                    <p>Our system is built for speed, making booking quick and hassle-free.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <i class="fas fa-smile-beam fa-3x text-primary mb-3"></i>
+                    <h5 class="fw-bold">Customer First</h5>
+                    <p>We prioritize user satisfaction, ensuring a smooth experience every time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

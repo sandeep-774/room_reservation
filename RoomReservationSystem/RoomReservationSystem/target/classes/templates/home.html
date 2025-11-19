@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="nav::Layout(~{::section})">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Reservation System</title>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Find Your Perfect Stay</h1>
+            <p class="lead mb-5">Luxurious rooms with exceptional service for business and leisure travelers</p>
+            <a href="#rooms" class="btn btn-light btn-lg rounded-pill px-5 py-3 fw-bold" th:href="@{/signin}">Let's Start</a>
+        </div>
+    </section>
+</body>
+</html>

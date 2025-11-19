@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="nav::Layout(~{::body})">
+
+<body>
+    <div class="container mt-5 signup" style="max-width: 600px;">
+        <h2 class="text-center mb-4">Create Account</h2>
+        
+        <form th:action="@{/signup}" th:object="${user}" method="post">
+
+            <!-- Name -->
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" th:field="*{name}" placeholder="Enter full name">
+                <div class="text-danger" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></div>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" th:field="*{email}" placeholder="Enter email">
+                <div class="text-danger" th:if="${#fields.hasErrors('email')}" th:errors="*{email}"></div>
+            </div>
+
+            <!-- Contact -->
+            <div class="mb-3">
+                <label class="form-label">Contact</label>
+                <input type="text" class="form-control" th:field="*{contact}" placeholder="Enter 10-digit number">
+                <div class="text-danger" th:if="${#fields.hasErrors('contact')}" th:errors="*{contact}"></div>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" class="form-control" th:field="*{password}" placeholder="Enter password">
+                <div class="text-danger" th:if="${#fields.hasErrors('password')}" th:errors="*{password}"></div>
+            </div>
+
+            <button class="btn btn-primary w-100" type="submit">Sign Up</button>
+        </form>
+    </div>
+</body>
+
+</html>

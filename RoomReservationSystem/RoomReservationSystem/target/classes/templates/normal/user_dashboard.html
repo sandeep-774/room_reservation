@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="normal/nav :: Layout(~{::section})">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+</head>
+
+<body>
+    <section>
+
+        <div class="container mt-4">
+
+            <div class="row">
+
+                <!-- Sidebar -->
+                <div class="col-md-3">
+
+                    <div class="list-group shadow-sm rounded-3">
+                        <p class="list-group-item text-center fw-bold bg-success text-white rounded-top">
+                            👤 <span th:text="${name}">User</span>
+                        </p>
+
+                        <a href="#" th:href="@{/user/dashboard}" class="list-group-item text-center fw-bold bg-light text-dark rounded-top">
+                            Dashboard
+                        </a>
+                        <a href="#" th:href="@{/user/roomReserve}" class="list-group-item list-group-item-action">Reserve A Room</a>
+                        <a href="#" th:href="@{/user/viewReservations}" class="list-group-item list-group-item-action">View Reservations</a>
+                        <a href="#" th:href="@{/user/searchReservation}" class="list-group-item list-group-item-action">Update Reservation</a>
+                        <a href="#" th:href="@{/user/searchReservation}" class="list-group-item list-group-item-action">Delete Reservation</a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                        <a href="#" class="list-group-item list-group-item-action">‎ </a>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+    <div class="col-md-9">
+    <div class="card shadow-lg border-0 rounded-3 h-100">
+        <div class="card-body">
+            <!-- Dynamic username -->
+            <h3 class="card-title">
+                Welcome Back, <span class="text-primary fw-bold" th:text="${name}">User</span> 👋
+            </h3>
+            <p class="text-muted">This is your personal dashboard where you can manage all your room reservations with ease.</p>
+            
+            <hr>
+
+            <p class="fw-semibold">Here’s what you can do:</p>
+            <ul class="list-unstyled ms-3">
+                <li class="mb-2">✨ <strong>Book</strong> a new room in just a few clicks</li>
+                <li class="mb-2">📅 <strong>View</strong> all your upcoming and past reservations</li>
+                <li class="mb-2">✏️ <strong>Update</strong> details of your existing bookings</li>
+                <li class="mb-2">🗑️ <strong>Cancel</strong> a reservation if your plans change</li>
+            </ul>
+            <div class="alert alert-info mt-4 rounded-3 shadow-sm">
+                📞 Need Help? Contact our support team anytime.  
+                We’re here to make your booking experience smooth and easy.
+            </div>
+
+            <div class="alert alert-success mt-3 rounded-3 shadow-sm">
+                🎉 Enjoy your stay with us, <span th:text="${fullName}">User</span>!
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

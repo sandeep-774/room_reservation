@@ -1,0 +1,114 @@
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+    --success-color: #198754;
+}
+        
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fb;
+    color: #333;
+}
+.navbar{
+    height: 10vh;
+}
+li a{
+    font-size: 1.3rem;
+}
+.hero-section {
+    background: linear-gradient(rgba(58, 60, 63, 0.8), rgba(72, 96, 131, 0.9)), 
+                url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 5vw 0;   /* ✅ responsive spacing */
+}
+/* Desktop */
+.hero-section {
+    padding: 100px 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 30px 0;
+    }
+}
+
+/* signup */
+.signup {
+    border: 1px solid #ddd;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+}
+
+
+
+/* Dropdown on hover */
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Dropdown background */
+.custom-dropdown {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef); /* subtle gray gradient */
+    border: none;
+    padding: 10px 0;
+}
+
+/* Dropdown items */
+.custom-dropdown .dropdown-item {
+    padding: 8px 18px;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+
+
+/* Underline animation */
+.cool-link {
+    position: relative;
+    display: inline-block;
+    transition: color 0.3s ease;
+}
+
+.cool-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.cool-link:hover::after {
+    width: 100%;
+}
+

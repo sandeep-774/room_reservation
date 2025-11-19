@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="nav::Layout(~{::body})">
+
+<body>
+    <div class="container mt-5 signup" style="max-width: 500px;">
+        <h2 class="text-center mb-4">Login</h2>
+        <!-- <p th:if="${message}" class="alert alert-success text-center">
+            <span th:text="${message}"></span>
+            <a th:href="@{/login}">Login</a>
+        </p> -->
+
+        <!-- Success message after signup -->
+<p th:if="${param.success}" class="alert alert-success text-center">
+    Registration successful! Please login.
+</p>
+
+<!-- Error message after failed login -->
+<p th:if="${param.error}" class="alert alert-danger text-center">
+    Invalid email or password. Please try again.
+</p>
+
+<!-- Logout message -->
+<p th:if="${param.logout}" class="alert alert-info text-center">
+    You have been logged out successfully.
+</p>
+
+        <form th:action="@{/dologin}" method="post">
+    <!-- Email -->
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" name="email" placeholder="Enter email">
+    </div>
+
+    <!-- Password -->
+    <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control" name="password" placeholder="Enter password">
+    </div>
+
+    <button class="btn btn-primary w-100" type="submit">Login</button>
+</form>
+
+
+        <div class="text-center mt-3">
+            <small>Don't have an account?
+                <a th:href="@{/signup}">Sign Up</a>
+            </small>
+        </div>
+    </div>
+</body>
+
+</html>
